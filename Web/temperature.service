@@ -1,0 +1,12 @@
+[Unit]
+Description=Umricam Boiler Temperature Monitor
+After=network.target
+
+[Service]
+User=johnoraw
+WorkingDirectory=/home/johnoraw
+ExecStart=/home/johnoraw/EnvWeb/venv/bin/python  /home/johnoraw/EnvWeb/temperature_web.py
+Restart=always
+
+[Install]
+WantedBy=multi-user.target

@@ -22,9 +22,6 @@ The two government schemes to address this are an exercise in cynical politics, 
 And don't talk about green policies, the last scheme (which had the green party in government) requires people to rebuild to 2008 standards, reuse old windows, etc.
 So I'm as environmentally friendly as I can afford to be, despite government policy.
 
-## November 2026
-I needed a quick and dirty web service, all details in the sub folder.
-
 1. The 1-wire temperature sensors demo code and hardware can be reviewed 
 [here.](https://github.com/JohnORaw/DS18B20)
 
@@ -32,3 +29,10 @@ I needed a quick and dirty web service, all details in the sub folder.
 [here.](https://github.com/JohnORaw/BME280)
 
 3. Next addition is for three ultrasonic flow transducers.
+
+
+## November 2026
+1. I needed a quick and dirty web service.
+2. Folder is /home/johnoraw/EnvWeb/
+3. Created a virtual environment
+4. 

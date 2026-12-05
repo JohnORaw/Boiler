@@ -22,6 +22,9 @@ The two government schemes to address this are an exercise in cynical politics, 
 And don't talk about green policies, the last scheme (which had the green party in government) requires people to rebuild to 2008 standards, reuse old windows, etc.
 So I'm as environmentally friendly as I can afford to be, despite government policy.
 
+## November 2026
+I needed a quick and dirty web service, all details in the sub folder.
+
 1. The 1-wire temperature sensors demo code and hardware can be reviewed 
 [here.](https://github.com/JohnORaw/DS18B20)
 
